@@ -1,0 +1,16 @@
+from . import models
+from . import wizard
+
+# from . import analyzer
+def pre_init_check(cr):
+
+    # Odoo Module
+    from odoo.service import common
+    from odoo.exceptions import ValidationError
+    from odoo import _
+
+    version_info = common.exp_version()
+    server_serie = version_info.get('server_serie')
+    if server_serie != '19.0':
+        raise ValidationError(
+            _('Module support Odoo series 19.0 found {}.'.format(server_serie)))

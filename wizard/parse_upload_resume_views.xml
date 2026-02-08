@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<odoo>
+    <record id="action_parse_upload_resume_view_form" model="ir.ui.view">
+        <field name="name">parse.upload.resume.view.form</field>
+        <field name="model">parse.upload.resume</field>
+        <field name="arch" type="xml">
+            <form string="Parse and Upload Resume">
+                <group>
+                    <!-- <field name="applicant_id" />
+                    <field name="job_id" /> -->
+                    <field name="resume_file" filename="resume_filename"/>
+                    <!-- <field name="parsed_data" widget="json"/> -->
+                </group>
+                <footer>
+                    <button
+                        name="action_parse_upload_resume"
+                        string="Parse and Upload Resume"
+                        type="object"
+                        class="btn-primary"
+                        data-hotkey="q"
+                    />
+                    <button string="Discard" class="btn-secondary" special="cancel" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>
+

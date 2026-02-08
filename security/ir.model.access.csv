@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_resume_import,Resum Import,model_resume_import,base.group_user,1,1,1,1
+access_resume_feed,Resum Feed,model_resume_feed,base.group_user,1,1,1,1

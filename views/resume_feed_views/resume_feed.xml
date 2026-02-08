@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_resume_feed_list" model="ir.ui.view">
+        <field name="name">resume.feed.tree</field>
+        <field name="model">resume.feed</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="email"/>
+                <field name="phone"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_resume_feed" model="ir.actions.act_window">
+        <field name="name">Resume Feed</field>
+        <field name="res_model">resume.feed</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_resume_feed"
+              name="Resume Feed"
+              parent="hr_ai_ats_recruitment.menu_ai_import"
+              action="action_resume_feed"
+              groups="hr_recruitment.group_hr_recruitment_user"
+              sequence="20"/>
+    
+
+</odoo>

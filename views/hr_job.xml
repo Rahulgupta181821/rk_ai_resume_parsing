@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id ='inherit_hr_job_form_view_from' model='ir.ui.view'>
+        <field name='name'>hr.job.form.inherit</field>
+        <field name='model'>hr.job</field>
+        <field name='inherit_id' ref='hr.view_hr_job_form' />
+        <field name='arch' type='xml'>
+            <!-- <xpath expr="//sheet/notebook/page[@string='Description']" position="inside">
+                <group>
+                    <field name="description" widget="html" options="{'toolbar': 'full'}"/>
+                </group>
+            </xpath> -->
+            <field name="expected_degree" position="after">
+                <field name="experience" placeholder="e.g. 1-3 Years"/>
+            </field>
+        </field>
+    </record>
+</odoo>
